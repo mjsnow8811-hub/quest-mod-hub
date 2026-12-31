@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>QUEST MOD HUB</title>
+
   <style>
     * {
       box-sizing: border-box;
@@ -79,12 +81,22 @@
     }
 
     .game-card {
+      display: block;
       background: #111b32;
       border: 1px solid #22385f;
       border-radius: 14px;
       padding: 30px;
       max-width: 500px;
       margin: auto;
+      text-decoration: none;
+      color: white;
+      transition: 0.2s;
+    }
+
+    .game-card:hover {
+      border-color: #39a9ff;
+      transform: translateY(-5px);
+      background: #162544;
     }
 
     .game-card h3 {
@@ -113,10 +125,12 @@
     }
   </style>
 </head>
+
 <body>
 
   <header>
     <div class="logo">QUEST MOD HUB</div>
+
     <nav>
       <a href="#games">Games</a>
       <a href="#about">About</a>
@@ -132,14 +146,18 @@
   <section class="games" id="games">
     <h2>Available Projects</h2>
 
-    <div class="game-card">
+    <a href="gorilla-soccer.html" class="game-card">
       <h3>Gorilla Soccer</h3>
+
       <p>
         Explore the QUEST MOD HUB project for Gorilla Soccer.
-        Compatibility, features, and release information will appear here.
+        Check out planned features, compatibility, and updates.
       </p>
-      <span class="status">STATUS: IN DEVELOPMENT</span>
-    </div>
+
+      <div class="status">STATUS: IN DEVELOPMENT</div>
+      <p style="margin-top:15px;">CLICK TO VIEW PROJECT →</p>
+    </a>
+
   </section>
 
   <section class="games" id="about">
