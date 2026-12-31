@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QUEST MOD MENU</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.menu {
+  max-width: 520px;
+  margin: 30px auto;
+  background: #151515;
+  border: 2px solid #e00020;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 25px #a00020;
+}
+
+.header {
+  background: #a90018;
+  padding: 23px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.header p {
+  margin-bottom: 0;
+  color: #ffdadd;
+}
+
+.content {
+  padding: 22px;
+}
+
+.section-title {
+  color: #ff304c;
+  border-bottom: 1px solid #444;
+  padding-bottom: 10px;
+  margin-top: 10px;
+}
+
+.feature {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+.feature span {
+  font-weight: bold;
+}
+
+input[type="checkbox"] {
+  width: 23px;
+  height: 23px;
+  accent-color: #ed1235;
+  cursor: pointer;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #ed1235;
+  margin-top: 15px;
+}
+
+.slider-box {
+  background: #222;
+  padding: 17px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+.value {
+  color: #ff405a;
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  padding: 17px;
+  color: #888;
+  border-top: 1px solid #333;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+
+  <div class="header">
+    <h1>QUEST MOD MENU</h1>
+    <p>GORILLA SOCCER PROJECT</p>
+  </div>
+
+  <div class="content">
+
+    <h3 class="section-title">MOVEMENT</h3>
+
+    <div class="feature">
+      <span>Long Arms</span>
+      <input type="checkbox">
+    </div>
+
+    <div class="feature">
+      <span>Fly</span>
+      <input type="checkbox">
+    </div>
+
+    <div class="feature">
+      <span>Hand-Controlled Flight</span>
+      <input type="checkbox">
+    </div>
+
+    <h3 class="section-title">GAME SETTINGS</h3>
+
+    <div class="feature">
+      <span>Low Gravity</span>
+      <input type="checkbox">
+    </div>
+
+    <div class="slider-box">
+      <span>Movement Speed</span>
+      <div class="value" id="speedValue">50%</div>
+      <input type="range" min="0" max="100" value="50"
+      oninput="document.getElementById('speedValue').textContent=this.value+'%'">
+    </div>
+
+    <h3 class="section-title">INFORMATION</h3>
+
+    <div class="feature">
+      <span>Headset</span>
+      <span class="value">Quest 3S</span>
+    </div>
+
+    <div class="feature">
+      <span>Project Status</span>
+      <span class="value">Preview</span>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    QUEST MOD HUB · MENU PREVIEW
+    <br><br>
+    Controls are visual previews and do not modify Gorilla Soccer.
+  </div>
+
+</div>
+
+</body>
+</html>
